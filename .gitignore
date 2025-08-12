@@ -1,0 +1,12 @@
+*.log
+token.txt
+Saved
+Binaries/*
+.idea 
+.vs
+.vsconfig
+Intermediate
+content/*
+
+!Binaries/.gitkeep
+!content/.gitkeep
